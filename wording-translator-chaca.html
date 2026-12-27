@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8dce6">
+<title>Wording Translator Chaca</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#e9a9c0;--deep:#bd6e8d;--cream:#fff8f5;--pale:#fdebf1;--brown:#805b60;--ink:#684b53;--line:#f1d1dc;--white:#fffdfc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:'Quicksand',sans-serif;background:radial-gradient(circle at 8% 8%,#fff 0 2px,transparent 3px),linear-gradient(145deg,#fff9f7,#fdebf1 52%,#f9e2e9);background-size:34px 34px,auto;min-height:100vh}
+.wrap{width:min(1080px,92%);margin:auto;padding:28px 0 48px}.top{text-align:center;padding:28px 12px 24px;position:relative}.eyebrow{display:inline-block;padding:7px 15px;border:1px solid var(--line);border-radius:99px;background:#fff9;font-size:12px;font-weight:700;letter-spacing:1.4px;color:var(--deep)}h1{font-family:'Baloo 2',sans-serif;font-size:clamp(39px,7vw,68px);line-height:1.05;margin:13px 0 8px;color:#c87596;font-weight:800;text-shadow:2px 3px 0 #fff}h1 span{font-family:inherit;font-size:1em;font-weight:inherit;color:inherit}.sub{font-size:14px;line-height:1.8;margin:0 auto;max-width:570px;color:#96717b}.decor{position:absolute;font-size:25px;color:#d88eaa;opacity:.8}.d1{left:8%;top:35px}.d2{right:9%;top:68px}.tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:8px 0 22px}.tab{border:1px solid var(--line);background:#fff9;color:#a86b81;border-radius:15px;padding:11px 20px;font:700 14px 'Quicksand';cursor:pointer;transition:.2s}.tab.active,.tab:hover{background:linear-gradient(135deg,#e8a9c1,#d98eac);color:white;box-shadow:0 7px 18px #d68eaa44;transform:translateY(-1px)}.panel{background:#fffdfceF;border:1px solid #f2d5df;border-radius:25px;padding:clamp(18px,3vw,30px);box-shadow:0 15px 40px #b9788c18;margin-bottom:18px}.panel h2{font:800 25px 'Baloo 2';color:#bd7790;margin:0 0 5px}.hint{font-size:13px;color:#a08087;margin:0 0 20px;line-height:1.6}.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:8px}.field.full{grid-column:1/-1}label{font-size:12px;font-weight:700;color:#986d7c;letter-spacing:.3px}textarea,select,input{width:100%;border:1px solid var(--line);border-radius:14px;background:#fffafa;padding:13px 14px;color:#694e56;font:600 14px 'Quicksand';outline:none;transition:.2s}textarea{min-height:150px;resize:vertical;line-height:1.7}textarea:focus,select:focus,input:focus{border-color:#d992ad;box-shadow:0 0 0 3px #f9e5ed}select{cursor:pointer}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.btn{border:0;border-radius:14px;padding:12px 19px;font:700 14px 'Quicksand';cursor:pointer;transition:.2s}.btn.primary{background:linear-gradient(135deg,#e6a4bd,#ce7e9d);color:white;box-shadow:0 6px 14px #d28ba644}.btn.soft{background:#fbe8ef;color:#a7657e;border:1px solid #f0d1dc}.btn:hover{transform:translateY(-2px);filter:saturate(1.08)}.btn:disabled{opacity:.6;cursor:wait;transform:none}.result{margin-top:18px;background:linear-gradient(135deg,#fff7f9,#fffdfb);border:1px dashed #e7b6c8;border-radius:18px;padding:16px}.result-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}.result-head strong{font:700 15px 'Baloo 2';color:#b66e89}.output{white-space:pre-wrap;line-height:1.85;font-size:14px;min-height:45px;overflow-wrap:anywhere}.small{font-size:11px;color:#a98790;line-height:1.6;margin-top:12px}.hidden{display:none!important}.footer{text-align:center;color:#a47e89;font-size:12px;padding:12px}.footer b{color:#bd7790}.sparkle{color:#d78eaa}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);background:#8e5f70;color:#fff;padding:11px 18px;border-radius:30px;font-size:13px;opacity:0;pointer-events:none;transition:.25s;z-index:5}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:650px){.wrap{width:94%;padding-top:14px}.top{padding-top:25px}.decor{font-size:19px}.d1{left:2%;top:20px}.d2{right:2%;top:42px}.grid{grid-template-columns:1fr}.field.full{grid-column:auto}.panel{border-radius:20px}.tab{padding:10px 14px;font-size:13px}.result-head{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <span class="decor d1">୨ৎ</span><span class="decor d2">✿</span>
+  <div class="eyebrow">♡ YOUR LITTLE WORDING CORNER ♡</div>
+  <h1>Wording <span>Translator</span><br>Chaca</h1>
+  <p class="sub">Translate your words and create sweet little wordings in your own style. Made with love and a sprinkle of sparkle ♡</p>
+</header>
+
+<nav class="tabs" aria-label="Pilih fitur">
+  <button class="tab active" data-tab="translator">୨ৎ Translator</button>
+  <button class="tab" data-tab="generator">✿ Wording Generator</button>
+</nav>
+
+<section class="panel" id="translator">
+  <h2>୨ৎ Text Translator</h2>
+  <p class="hint">Terjemahkan tulisanmu ke berbagai bahasa dengan mudah.</p>
+  <div class="grid">
+    <div class="field"><label for="fromLang">BAHASA ASAL</label><select id="fromLang">
+      <option value="id">Indonesia</option><option value="en">English</option><option value="ms">Malay</option><option value="ja">Japanese</option><option value="ko">Korean</option><option value="zh">Chinese (Simplified)</option><option value="fr">French</option><option value="de">German</option><option value="es">Spanish</option><option value="it">Italian</option><option value="pt">Portuguese</option><option value="ar">Arabic</option><option value="th">Thai</option><option value="tl">Filipino</option><option value="ru">Russian</option><option value="hi">Hindi</option>
+    </select></div>
+    <div class="field"><label for="toLang">TERJEMAHKAN KE</label><select id="toLang">
+      <option value="en">English</option><option value="id">Indonesia</option><option value="ms">Malay</option><option value="ja">Japanese</option><option value="ko">Korean</option><option value="zh">Chinese (Simplified)</option><option value="fr">French</option><option value="de">German</option><option value="es">Spanish</option><option value="it">Italian</option><option value="pt">Portuguese</option><option value="ar">Arabic</option><option value="th">Thai</option><option value="tl">Filipino</option><option value="ru">Russian</option><option value="hi">Hindi</option>
+    </select></div>
+    <div class="field full"><label for="sourceText">TEKS YANG INGIN DITERJEMAHKAN</label><textarea id="sourceText" placeholder="Tulis kalimat atau paragraf di sini..."></textarea></div>
+  </div>
+  <div class="actions"><button class="btn primary" id="translateBtn">Translate ♡</button><button class="btn soft" id="swapBtn">⇄ Tukar bahasa</button><button class="btn soft" id="clearTranslate">Clear</button></div>
+  <div class="result"><div class="result-head"><strong>♡ Translation result</strong><button class="btn soft" id="copyTranslation">Copy hasil</button></div><div class="output" id="translationOutput">Hasil terjemahan akan muncul di sini ♡</div></div>
+  <p class="small">Translator memakai layanan MyMemory gratis dan membutuhkan koneksi internet. Penggunaan gratis memiliki batas harian dan hasil terjemahan otomatis mungkin perlu diperiksa kembali.</p>
+</section>
+
+<section class="panel hidden" id="generator">
+  <h2>✿ Wording Generator</h2>
+  <p class="hint">Pilih tema dan gaya yang kamu suka. Generator akan merangkai wording dari koleksi template Chaca.</p>
+  <div class="grid">
+    <div class="field"><label for="category">KATEGORI</label><select id="category">
+      <option value="intro">Introduction</option><option value="birthday">Birthday</option><option value="friendship">Friendship</option><option value="love">Love & Appreciation</option><option value="bio">Bio & Profile</option><option value="invitation">Invitation</option><option value="thanks">Thank You</option><option value="motivation">Motivation</option>
+    </select></div>
+    <div class="field"><label for="style">GAYA WORDING</label><select id="style"><option value="cute">Cute & sweet</option><option value="aesthetic">Aesthetic</option><option value="warm">Warm & heartfelt</option><option value="simple">Simple</option><option value="playful">Playful</option></select></div>
+    <div class="field"><label for="length">PANJANG WORDING</label><select id="length"><option value="short">Pendek</option><option value="medium" selected>Sedang</option><option value="long">Panjang</option></select></div>
+    <div class="field"><label for="language">BAHASA</label><select id="language"><option value="id">Indonesia</option><option value="en">English</option><option value="mix">Indo-English mix</option></select></div>
+    <div class="field full"><label for="topic">IDE / DETAIL TAMBAHAN (OPSIONAL)</label><input id="topic" placeholder="Contoh: untuk sahabat yang selalu ada..."></div>
+  </div>
+  <div class="actions"><button class="btn primary" id="generateBtn">Generate wording ✿</button><button class="btn soft" id="againBtn">↻ Regenerate</button><button class="btn soft" id="clearGenerator">Clear</button></div>
+  <div class="result"><div class="result-head"><strong>♡ Your wording</strong><button class="btn soft" id="copyWording">Copy wording</button></div><div class="output" id="wordingOutput">Wording buatanmu akan muncul di sini ♡</div></div>
+  <p class="small">Generator ini bekerja tanpa AI: hasil dirangkai dari koleksi template lokal berdasarkan pilihanmu. Ide tambahan akan dimasukkan ke dalam wording.</p>
+</section>
+
+<footer class="footer">made with <span class="sparkle">♡ ✧</span> by <b>Chaca</b> · Wording Translator Chaca</footer>
+</div>
+<div class="toast" id="toast">Copied to clipboard ♡</div>
+<script>
+const $=id=>document.getElementById(id);
+document.querySelectorAll('.tab').forEach(btn=>btn.addEventListener('click',()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===btn));
+  $('translator').classList.toggle('hidden',btn.dataset.tab!=='translator');
+  $('generator').classList.toggle('hidden',btn.dataset.tab!=='generator');
+}));
+function toast(msg='Copied to clipboard ♡'){const t=$('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1900)}
+async function copyText(text){if(!text||text.includes('akan muncul'))return toast('Belum ada hasil untuk disalin ♡');try{await navigator.clipboard.writeText(text);toast()}catch(e){const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();toast()}}
+$('copyTranslation').onclick=() => copyText($('translationOutput').textContent);
+$('copyWording').onclick=() => copyText($('wordingOutput').textContent);
+$('swapBtn').onclick=()=>{const a=$('fromLang'),b=$('toLang'),v=a.value;a.value=b.value;b.value=v;const t=$('sourceText');t.value=$('translationOutput').textContent.includes('akan muncul')?t.value:$('translationOutput').textContent;$('translationOutput').textContent='Bahasa berhasil ditukar. Tekan Translate ♡'};
+$('clearTranslate').onclick=()=>{$('sourceText').value='';$('translationOutput').textContent='Hasil terjemahan akan muncul di sini ♡'};
+$('translateBtn').onclick=async()=>{
+ const text=$('sourceText').value.trim();if(!text)return toast('Tulis teksnya dulu ya ♡');
+ if($('fromLang').value===$('toLang').value){$('translationOutput').textContent=text;return}
+ const btn=$('translateBtn');btn.disabled=true;btn.textContent='Translating...';
+ $('translationOutput').textContent='Sedang menerjemahkan, tunggu sebentar ya ♡';
+ try{
+  const pair=$('fromLang').value+'|'+$('toLang').value;
+  const url='https://api.mymemory.translated.net/get?q='+encodeURIComponent(text.slice(0,450))+'&langpair='+encodeURIComponent(pair);
+  const res=await fetch(url);if(!res.ok)throw new Error('Layanan sedang tidak tersedia');
+  const data=await res.json();if(data.responseStatus!==200)throw new Error(data.responseDetails||'Terjemahan gagal');
+  $('translationOutput').textContent=data.responseData.translatedText||'Terjemahan tidak ditemukan.';
+ }catch(e){$('translationOutput').textContent='Maaf, terjemahan belum berhasil. Periksa koneksi internet atau coba lagi nanti. ('+e.message+')'}
+ finally{btn.disabled=false;btn.textContent='Translate ♡'}
+};
+
+const templates={
+ intro:{
+  cute:{id:['Hii, kenalin! Aku {name}. Senang sekali bisa bertemu dan berbagi cerita di sini. Semoga kita bisa saling mengenal lebih dekat, yaa ♡','Halo semuanya! Selamat datang di sudut kecilku. Aku suka hal-hal sederhana, cerita manis, dan bertemu orang-orang baru. Jangan sungkan untuk menyapa!'],en:['Hiii, I’m {name}! Welcome to my little corner. I’m happy to meet new people and share lovely moments together. Feel free to say hello!'],mix:['Hii, aku {name}! Welcome to my little space. Senang banget bisa kenalan dan sharing little things with you. Let’s be friends, okay? ♡']},
+  aesthetic:{id:['Di antara banyak cerita, izinkan aku memperkenalkan sedikit tentang diri sendiri. Aku {name}, seseorang yang sedang menikmati proses tumbuh dan menemukan hal-hal baru.'],en:['A little introduction from me: I’m {name}, collecting little moments, meaningful stories, and beautiful memories along the way.'],mix:['A little note about me: aku {name}, menikmati small things, meaningful conversations, and every little journey.']},
+  warm:{id:['Salam kenal semuanya. Aku {name}. Semoga ruang ini bisa menjadi tempat yang nyaman untuk berbagi cerita, bertukar pikiran, dan mengenal satu sama lain dengan baik.'],en:['It’s lovely to meet you. I’m {name}, and I hope this little space becomes a warm place for kind conversations and meaningful connections.'],mix:['Salam kenal! I’m {name}. Semoga kita bisa share good stories, learn new things, and make this space feel warm for everyone.']},
+  simple:{id:['Halo, aku {name}. Senang berkenalan dengan kalian. Semoga kita bisa berteman baik!'],en:['Hello, I’m {name}. Nice to meet you. Hope we can get along!'],mix:['Halo, I’m {name}. Nice to meet you, semoga kita bisa berteman!']},
+  playful:{id:['Halooo, penghuni dunia maya! Aku {name}, si pencari cerita seru dan teman baru. Jangan malu-malu buat menyapa, ya! ♡'],en:['Hellooo, lovely people! I’m {name}, here for fun chats, new stories, and good vibes. Come say hi!'],mix:['Hellooo! Aku {name}, ready for fun chats and cerita random. Jangan jadi silent reader terus, say hi dong!']}
+ },
+ birthday:{
+  cute:{id:['Selamat bertambah usia! Semoga hari-harimu dipenuhi hal-hal manis, tawa yang tulus, dan banyak alasan untuk bahagia. You deserve all the lovely things! ♡'],en:['Happy birthday, lovely soul! May your days be filled with gentle surprises, warm hugs, and countless little reasons to smile. You deserve the sweetest things!'],mix:['Happy birthday! Semoga tahun ini penuh happy moments, good people, and beautiful surprises. Wishing you all the sweetest things! ♡']},
+  aesthetic:{id:['Satu bab baru dimulai hari ini. Semoga langkahmu selalu ditemani keberanian, ketenangan, dan hal-hal baik yang datang pada waktu terbaik. Selamat ulang tahun.'],en:['A new chapter begins today. May this year bring quiet joy, meaningful moments, and beautiful things that find their way to you. Happy birthday.'],mix:['Another chapter begins. Semoga perjalanan barumu dipenuhi quiet happiness, meaningful moments, and lovely surprises. Happy birthday.']},
+  warm:{id:['Terima kasih sudah hadir dan menjadi pribadi yang begitu berarti. Semoga semua doa baik menemukan jalannya, dan semoga kamu selalu dikelilingi orang-orang yang menyayangimu. Selamat ulang tahun!'],en:['I hope you always remember how appreciated you are. May every kind wish find its way to you, and may you always be surrounded by people who care. Happy birthday!'],mix:['You deserve to feel loved today and every day. Semoga semua doa baik terkabul dan kamu selalu dikelilingi orang-orang tulus. Happy birthday!']},
+  simple:{id:['Selamat ulang tahun! Semoga sehat selalu, panjang umur, dan semua harapan baikmu segera terwujud.'],en:['Happy birthday! Wishing you good health, happiness, and all the best in the year ahead.'],mix:['Happy birthday! Semoga sehat, bahagia, and all your wishes come true!']},
+  playful:{id:['Horeee, level usia bertambah! Semoga rezeki, kebahagiaan, dan kejutan menyenangkan ikut naik level juga. Have the best birthday!'],en:['Yay, it’s your special day! More laughs, more adventures, more cake, and more wonderful memories. Have the best one!'],mix:['Level up! Semoga makin banyak good vibes, rezeki, cake, and unforgettable memories. Enjoy your day!']}
+ },
+ friendship:{
+  cute:{id:['Terima kasih sudah menjadi bagian dari cerita kecilku. Kehadiranmu membuat banyak hari terasa lebih ringan dan menyenangkan. Semoga persahabatan ini selalu punya ruang untuk tumbuh. ♡'],en:['Thank you for being part of my little story. You make ordinary days feel brighter, and I hope our friendship keeps growing through every season.'],mix:['Thank you for being here! Kamu bikin ordinary days feel special. Semoga friendship kita tetap hangat, even when life gets busy. ♡']},
+  aesthetic:{id:['Beberapa pertemuan sederhana ternyata mampu menjadi kenangan yang menetap lama. Terima kasih telah menjadi salah satu bagian paling hangat dalam perjalanan ini.'],en:['Some connections quietly become the most beautiful parts of our story. Thank you for being one of those rare and meaningful people.'],mix:['Some people become beautiful chapters in our story. Thank you sudah jadi one of the warmest parts of mine.']},
+  warm:{id:['Aku mungkin tidak selalu punya kata-kata yang tepat, tetapi aku ingin kamu tahu bahwa kehadiranmu sangat berarti. Terima kasih sudah mendengarkan, memahami, dan tetap ada.'],en:['I may not always find the perfect words, but I hope you know how much your friendship means to me. Thank you for listening, understanding, and being there.'],mix:['I may not always say it, tapi aku bersyukur punya teman seperti kamu. Thank you for listening and staying through the little ups and downs.']},
+  simple:{id:['Terima kasih sudah menjadi teman yang baik. Semoga kita selalu bisa saling mendukung dan berbagi banyak cerita.'],en:['Thank you for being such a good friend. I hope we keep supporting each other and making lovely memories.'],mix:['Thank you sudah jadi teman baik. Let’s keep supporting each other and making memories!']},
+  playful:{id:['Partner cerita random, tukang ketawa, sekaligus teman berbagi hal-hal absurd. Jangan berubah jadi orang asing, ya! We still have lots of stories to make!'],en:['My favorite partner in random conversations and silly laughs. Please stay weird with me; we still have so many memories to make!'],mix:['Partner in crime untuk cerita random and silly laughs! Jangan bosen sama aku, we still have so many memories to make!']}
+ },
+ love:{
+  cute:{id:['Ada banyak hal sederhana yang terasa lebih indah sejak mengenalmu. Terima kasih sudah hadir dengan caramu sendiri. Semoga kita selalu punya alasan untuk saling tersenyum. ♡'],en:['Little things feel brighter with you around. Thank you for being exactly who you are, and for making ordinary moments feel a little more special.'],mix:['Everything feels a little brighter with you. Thank you sudah hadir dengan your own lovely way. Semoga kita selalu punya reasons to smile. ♡']},
+  aesthetic:{id:['Di antara riuhnya dunia, ada ketenangan yang kutemukan dalam percakapan sederhana bersamamu. Barangkali, beberapa hal memang terasa indah tanpa perlu banyak penjelasan.'],en:['In the middle of a noisy world, I find a quiet kind of comfort in our simplest conversations. Some things are beautiful without needing an explanation.'],mix:['In a noisy world, you feel like a quiet little comfort. Ada hal-hal yang simply beautiful without needing too many words.']},
+  warm:{id:['Aku menghargai setiap perhatian kecil dan waktu yang kamu berikan. Semoga kamu tidak pernah lupa bahwa dirimu juga pantas menerima kebaikan sebanyak yang kamu berikan kepada orang lain.'],en:['I appreciate every little kindness you share. I hope you never forget that you deserve the same care, patience, and happiness you give to others.'],mix:['I appreciate every little thing you do. Jangan lupa, you deserve the same kindness and happiness that you always give to others.']},
+  simple:{id:['Terima kasih sudah hadir dan membuat hari-hariku lebih menyenangkan. Aku sangat menghargaimu.'],en:['Thank you for being here and making my days brighter. I truly appreciate you.'],mix:['Thank you sudah hadir and making my days brighter. I appreciate you!']},
+  playful:{id:['Kamu itu seperti notifikasi favorit: selalu berhasil bikin aku penasaran dan tersenyum. Jangan protes, ini fakta kecil yang menyenangkan!'],en:['You are like my favorite notification: somehow, you always make me smile. Just a little fact I had to share!'],mix:['You are my favorite notification! Entah bagaimana, kamu selalu berhasil bikin aku smile. That is a cute little fact!']}
+ },
+ bio:{
+  cute:{id:['୨ৎ little dreamer | collecting happy moments, sweet memories, and tiny things that make life lovely ♡'],en:['୨ৎ little dreamer | collecting happy moments, sweet memories, and tiny things that make life lovely ♡'],mix:['୨ৎ little dreamer | suka hal-hal kecil, sweet memories, and pretty little moments ♡']},
+  aesthetic:{id:['soft heart, quiet mind, endless little dreams. finding beauty in ordinary days.'],en:['soft heart, quiet mind, endless little dreams. finding beauty in ordinary days.'],mix:['soft heart, quiet mind, and banyak little dreams. finding beauty in ordinary days.']},
+  warm:{id:['sedang belajar tumbuh, menikmati proses, dan menyebarkan hal baik sebisanya.'],en:['growing gently, learning every day, and leaving a little kindness wherever I go.'],mix:['growing gently, belajar setiap hari, and sharing a little kindness along the way.']},
+  simple:{id:['just me, my stories, and little things I love.'],en:['just me, my stories, and little things I love.'],mix:['just me, cerita kecil, and things I love.']},
+  playful:{id:['part-time overthinker, full-time dreamer, professional snack enjoyer ♡'],en:['part-time overthinker, full-time dreamer, professional snack enjoyer ♡'],mix:['part-time overthinker, full-time dreamer, and pencinta cemilan ♡']}
+ },
+ invitation:{
+  cute:{id:['Hai, kamu! Ada sedikit keseruan yang ingin kami bagikan. Yuk, luangkan waktu untuk hadir dan membuat momen ini jadi lebih manis bersama-sama. Kami tunggu, ya! ♡'],en:['Hello, lovely! We have something special to share. Come spend a little time with us and make this moment even sweeter. We would love to see you there!'],mix:['Hii, lovely! Ada little special moment yang ingin kami rayakan. Come join us and make more sweet memories together! ♡']},
+  aesthetic:{id:['Dengan senang hati, kami mengundangmu untuk menjadi bagian dari momen sederhana namun bermakna ini. Kehadiranmu akan menjadi cerita indah tersendiri.'],en:['You are warmly invited to be part of a simple yet meaningful moment. Your presence would make this occasion even more memorable.'],mix:['You are warmly invited untuk menjadi bagian dari this meaningful moment. Kehadiranmu would make it even more special.']},
+  warm:{id:['Akan menjadi kebahagiaan bagi kami jika kamu bisa hadir. Mari berbagi waktu, cerita, dan kenangan baik dalam kesempatan ini. Sampai bertemu!'],en:['It would mean so much to have you with us. Let’s share good moments, warm conversations, and lovely memories. Hope to see you there!'],mix:['It would mean so much kalau kamu bisa hadir. Let’s share good moments and make lovely memories together!']},
+  simple:{id:['Jangan lupa datang, ya! Kami menantikan kehadiranmu. Sampai bertemu!'],en:['Please join us! We look forward to seeing you there. See you!'],mix:['Jangan lupa join us, ya! Looking forward to seeing you!']},
+  playful:{id:['Sudah siap untuk seru-seruan? Catat waktunya dan jangan sampai ketinggalan, ya! Kehadiranmu wajib masuk daftar keseruan kami. See you!'],en:['Ready for a little fun? Save the date and do not miss out. Your presence is officially on our must-have list. See you!'],mix:['Ready for some fun? Save the date, jangan sampai ketinggalan. Your presence is a must! See you there!']}
+ },
+ thanks:{
+  cute:{id:['Terima kasih banyak untuk kebaikan dan perhatian kecil yang kamu berikan. Mungkin terlihat sederhana, tetapi semuanya sangat berarti bagiku. Sending lots of appreciation! ♡'],en:['Thank you so much for your kindness and thoughtful little gestures. They may seem small, but they mean more than you know. Sending lots of appreciation!'],mix:['Thank you so much! Kebaikan kecilmu means a lot to me. Sending you lots of appreciation and warm wishes! ♡']},
+  aesthetic:{id:['Ada kebaikan yang tidak selalu bisa dibalas dengan kata-kata. Terima kasih telah menjadi bagian dari hari yang terasa lebih baik.'],en:['Some kindness cannot be fully repaid with words. Thank you for making an ordinary day feel a little more meaningful.'],mix:['Some kindness goes beyond words. Terima kasih sudah membuat an ordinary day feel more meaningful.']},
+  warm:{id:['Aku benar-benar menghargai waktu, tenaga, dan perhatian yang sudah kamu berikan. Terima kasih telah membantu dengan tulus. Semoga kebaikanmu kembali dalam banyak bentuk.'],en:['I truly appreciate the time, effort, and care you have given. Thank you for helping so sincerely. May your kindness find its way back to you.'],mix:['I truly appreciate your time and effort. Terima kasih sudah membantu dengan tulus. May your kindness come back to you in lovely ways.']},
+  simple:{id:['Terima kasih banyak atas bantuan dan kebaikanmu. Aku sangat menghargainya!'],en:['Thank you so much for your help and kindness. I really appreciate it!'],mix:['Thank you banyak atas bantuanmu. I really appreciate it!']},
+  playful:{id:['Terima kasih banyak! Kebaikanmu masuk daftar hal baik yang bikin hari ini makin cerah. Hutang traktir? Bercanda... atau tidak? ♡'],en:['Thank you a bunch! Your kindness has officially made my day brighter. You are a lovely human, and that is a fact!'],mix:['Thank youu! You just made my day brighter. Kebaikanmu deserves a thousand little stars! ✧']}
+ },
+ motivation:{
+  cute:{id:['Pelan-pelan saja, ya. Kamu tidak harus menyelesaikan semuanya hari ini. Setiap langkah kecil tetap berarti, dan kamu boleh bangga pada prosesmu sendiri. ♡'],en:['Take it one little step at a time. You do not have to figure everything out today. Every small step matters, and you can be proud of your own journey.'],mix:['One little step at a time, ya. Kamu nggak harus figure everything out today. Every small progress still matters. ♡']},
+  aesthetic:{id:['Tidak semua bunga mekar pada musim yang sama. Beri dirimu waktu untuk bertumbuh; perjalananmu tetap berharga meski jalannya berbeda.'],en:['Not every flower blooms in the same season. Give yourself room to grow; your journey is meaningful even when it looks different.'],mix:['Not every flower blooms at the same time. Beri dirimu ruang to grow; your journey is still beautiful.']},
+  warm:{id:['Saat semuanya terasa sulit, ingatlah bahwa kamu sudah melewati banyak hal sampai hari ini. Beristirahatlah jika perlu, lalu lanjutkan saat kamu siap. Kamu tidak harus terburu-buru.'],en:['When things feel difficult, remember how far you have already come. Rest when you need to, then continue when you are ready. You do not have to rush.'],mix:['When things feel difficult, remember how far you have come. Istirahat kalau perlu, then continue when you feel ready. No need to rush.']},
+  simple:{id:['Tetap semangat! Lakukan yang terbaik, nikmati prosesnya, dan jangan menyerah pada dirimu sendiri.'],en:['Keep going! Do your best, enjoy the process, and do not give up on yourself.'],mix:['Keep going! Lakukan yang terbaik and enjoy the process. You can do this!']},
+  playful:{id:['Hei, jangan lupa kasih tepuk tangan untuk dirimu sendiri! Kamu sedang berproses, bukan berlomba. Jadi tarik napas, minum air, dan lanjutkan pelan-pelan!'],en:['Hey, do not forget to cheer for yourself! You are growing, not racing. Take a breath, drink some water, and keep going at your own pace!'],mix:['Hey, give yourself some credit! Kamu sedang growing, not racing. Take a breath, drink water, and keep going!']}
+ }
+};
+let lastWording='';
+function choose(arr){return arr[Math.floor(Math.random()*arr.length)]}
+function generate(){
+ const cat=$('category').value,style=$('style').value,len=$('length').value,lang=$('language').value;
+ const bank=templates[cat][style];let pool=bank[lang]||bank.id;let result=choose(pool);
+ const detail=$('topic').value.trim();
+ if(detail){result=result.replace('{name}',detail).replace(/\{name\}/g,'').trim();if(!result.toLowerCase().includes(detail.toLowerCase()))result += '\n\n' + (lang==='en'?'A little note: ':'Sedikit tambahan: ')+detail+'.'}
+ if(len==='short'){result=result.split(/[.!?]/).filter(Boolean).slice(0,1).join('. ').trim();if(result&&!/[.!?]$/.test(result))result+='.'}
+ if(len==='long'){const add=lang==='en'?'\n\nMay the little things bring you comfort, and may every new day offer a reason to keep smiling.':lang==='mix'?'\n\nSemoga selalu ada little things yang bikin kamu tersenyum, and may every new day bring something good.':'\n\nSemoga selalu ada hal-hal kecil yang membuatmu tersenyum. Tidak perlu terburu-buru, nikmati setiap proses dan simpan hal-hal baik sebagai kenangan yang berharga.';result+=add}
+ lastWording=result;$('wordingOutput').textContent=result;
+}
+$('generateBtn').onclick=generate;$('againBtn').onclick=()=>{if(!lastWording)generate();else generate()};
+$('clearGenerator').onclick=()=>{$('topic').value='';$('wordingOutput').textContent='Wording buatanmu akan muncul di sini ♡';lastWording=''};
+</script>
+</body>
+</html>
