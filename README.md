@@ -1,0 +1,2 @@
+# translatorchaca
+translator wording
